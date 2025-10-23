@@ -1,0 +1,22 @@
+import Header from "@/components/Skill/Header";
+import PythonfullstackServiceDetails from "@/components/Pythonfullstack/PythonfullstackServiceDetails";
+import PythonfullstackServiceHeadline from "@/components/Pythonfullstack/PythonfullstackServiceHeadline";
+import PythonfullstackCareerOpportunities from "@/components/Pythonfullstack/PythonfullstackCareerOpportunities";
+import PythonfullstackCertification from "@/components/Pythonfullstack/PythonfullstackCertification";
+import PythonfullstackFaqSection from "@/components/Pythonfullstack/PythonfullstackFaqSection";
+import React from "react";
+export default function PythonfullstackPage() {
+    return (
+        <div>
+            <Header />
+            <PythonfullstackServiceHeadline />
+            <PythonfullstackServiceDetails   />
+            <PythonfullstackCareerOpportunities />
+            <PythonfullstackCertification />
+            <PythonfullstackFaqSection      />
+            {/* Add your Python fullstack page components here */}
+
+        </div>
+    );
+}
+            
